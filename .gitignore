@@ -1,0 +1,4 @@
+*.iqtree
+*.log
+*.ckp.gz
+*.bseq
